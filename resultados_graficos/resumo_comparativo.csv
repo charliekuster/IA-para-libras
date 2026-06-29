@@ -1,0 +1,3 @@
+tecnica,acuracia,erro,entrada_valores,train_samples,test_samples
+KNN_landmarks,0.9979133226324237,0.002086677367576284,63,12468,6230
+CNN_pixels_crop,0.9668571352958679,0.03314286470413208,49152,14700,5250
